@@ -1,5 +1,3 @@
-# p5thzn4tk8-ui.github.io
-<!DOCTYPE html>
 <html lang="de">
 <head>
     <meta charset="UTF-8">
